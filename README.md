@@ -92,4 +92,6 @@ Author
 Chioma Agosi
 Backend Engineer in training with strong interest in full-stack development and hands-on design.
 
+Project idea from:https://roadmap.sh/projects/personal-blog
+
 If you'd like to collaborate, give feedback, or view more projects, please get in touch.
