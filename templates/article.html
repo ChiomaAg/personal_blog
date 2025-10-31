@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='flower.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='article.css') }}">
+    <meta charset="UTF-8" />
+    <meta charset="UTF-8" />
+    <title>Article</title>
+</head>
+
+<body>
+
+    <strong>
+        <div class="dashboard"><a href="{{ url_for('admin') }}">Back to Dashboard</a></div>
+    </strong>
+
+    {% if article %}
+    <div class="view-box">
+        <div class="title-display">
+            <div style="font-size: 40px;">
+                {{ article.title }}
+            </div>
+
+            <strong>
+                <p>{{ article.date }}</p>
+            </strong>
+        </div>
+
+        <div class="content-box">
+            <p>{{ article.content}}</p>
+        </div>
+    </div>
+
+    {% endif %}
+
+</body>
+
+</html>

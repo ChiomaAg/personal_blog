@@ -1,0 +1,113 @@
+body {
+    background-color: rgb(242, 206, 212);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f7c6d0, rgb(242, 206, 212));
+    padding-top: 20px;
+    color: whitesmoke;
+}
+
+.page-title {
+    height: 80px;
+    width: 20%;
+    color: whitesmoke;
+    line-height: 0.8;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    background-color: rgb(216, 114, 153);
+    border-style: solid;
+    border-width: 2px;
+    border-color: rgb(216, 114, 153);
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.article-box {
+    background: rgb(216, 114, 153);
+    border-radius: 15px;
+    width: 25%;
+    margin: auto;
+    color: whitesmoke;
+}
+
+.form-style {
+
+    margin: 70px auto;
+    padding: 20px;
+}
+
+textarea {
+    box-sizing: border-box;
+    border: solid 2px rgb(216, 114, 153);
+    border-radius: 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    ;
+    background-color: #f9e4e8;
+}
+
+input[type=date] {
+    box-sizing: border-box;
+    border: solid 2px rgb(216, 114, 153);
+    border-radius: 8px;
+    height: 25px;
+    width: 120px;
+    background-color: #f9e4e8;
+}
+
+input[type=submit] {
+    box-sizing: border-box;
+    border: solid 2px rgb(242, 206, 212);
+    border-radius: 8px;
+    height: 22px;
+    background-color: #f9e4e8;
+    color: black;
+}
+
+.dashboard a {
+    color: whitesmoke;
+    text-decoration: none;
+}
+
+
+.dashboard {
+    color: whitesmoke;
+    border: 2px solid rgb(216, 114, 153);
+    padding-top: 10px;
+    margin-top: 20px;
+    height: 30px;
+    width: 10%;
+    background-color: rgb(216, 114, 153);
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.title-display {
+    display: grid;
+    grid-template-columns: 700px auto;
+    max-width: 1200px;
+    padding-top: 20px;
+    padding-left: 40px;
+    padding-bottom: 20px;
+    align-items: end;
+}
+
+.view-box {
+    background: rgb(216, 114, 153);
+    border-radius: 15px;
+    width: 50%;
+    margin: 60px auto;
+    color: whitesmoke;
+    height: 800px;
+}
+
+.content-box {
+    background-color: #f9e4e8;
+    height: 600px;
+    padding-left: 80px;
+    padding-top: 40px;
+    padding-right: 80px;
+    padding-bottom: 40px;
+    color: black;
+    margin-left: 40px;
+    margin-right: 40px;
+    border-radius: 10px;
+}

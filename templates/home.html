@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='flower.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <meta charset="UTF-8" />
+    <title>Personal Blog</title>
+</head>
+
+<body>
+    <div class="blog-title">
+        <h2>Chioma's Blog</h2>
+    </div>
+    
+    
+    <div class="article-box">
+        <div class="article-head">
+            <div class="titles">
+                <h3>Recent Articles</h3>
+            </div>
+            <div style="font-size: 18px;"><p><strong><a href="{{ url_for('login') }}">login</a></strong></p></div>
+        </div>
+
+        {% if articles %}
+            {% for article in articles %}
+            <div class="article-display-home">
+
+                <div>
+                    <h3>
+                        <a href="{{ url_for('view_article', filename=article.filename) }}">
+                            {{ article.title }}
+                        </a>
+                    </h3>
+                </div>
+                <h3><small>
+                        <div>
+                            {{ article.date }}
+                        </div>
+                    </small></h3>
+                
+            </div>
+                
+            {% endfor %}
+        {% else %}
+            <p>No articles yet. Write your first one!</p>
+        {% endif %}
+
+    </div>
+
+</body>
+
+</html>
